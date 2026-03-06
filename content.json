@@ -1,0 +1,53 @@
+{
+  "business_name": "Law Office of Mario Zapata",
+  "attorney": "Mario Zapata",
+  "phone": "(714) 441-2800",
+  "fax": "(714) 442-2320",
+  "email": "contact@mzapatalaw.com",
+  "address": "1100 E. Orangethorpe Avenue Suite 200C, Anaheim, CA 92801",
+  "languages": ["English", "Spanish"],
+  "years_experience": "9",
+  "memberships": ["American Immigration Lawyers Association (AILA)", "Los Angeles County Bar Association (LACBA)"],
+  "about_text": "Dedicated to providing individual and personal service in handling your immigration and criminal case. Offers honest, high-quality representation at an affordable price. Free consultations and flexible payment plans.",
+  "practice_areas": [
+    {
+      "name": "Family-Based Immigration",
+      "items": ["Fiancee visas", "Green cards", "Same-sex marriage", "I-601/I-601A waivers", "VAWA", "Naturalization", "Military parole"]
+    },
+    {
+      "name": "Deportation Defense",
+      "items": ["Asylum", "Cancellation of removal", "Removal proceedings"]
+    },
+    {
+      "name": "Employment-Based Immigration",
+      "items": ["PERM", "E-1/E-2 visas", "H-1B visas", "L-1 visas", "TN visas"]
+    },
+    {
+      "name": "Executive Action",
+      "items": ["DACA", "DAPA", "Biden PIP Program"]
+    },
+    {
+      "name": "Criminal Law",
+      "items": []
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Mario was very responsive and affordable. He helped us with our U-visa and we are so grateful.",
+      "author": "Client"
+    },
+    {
+      "quote": "We had a very positive experience with the adjustment of status process. Highly recommend.",
+      "author": "Client"
+    },
+    {
+      "quote": "Mario successfully handled our H-1B renewal. Professional and knowledgeable.",
+      "author": "Client"
+    }
+  ],
+  "images_downloaded": [
+    "assets/images/attorney.webp",
+    "assets/images/aila.webp",
+    "assets/images/lacba.webp"
+  ]
+}
